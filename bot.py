@@ -4,9 +4,9 @@ from flask import Flask
 import telebot
 from telebot.types import InlineKeyboardMarkup, InlineKeyboardButton
 
-BOT_TOKEN = os.environ.get("BOT_TOKEN", "YOUR_BOT_TOKEN_HERE")
-ADMIN_ID = int(os.environ.get("ADMIN_ID", "123456789"))
-VIP_CHANNEL_ID = int(os.environ.get("VIP_CHANNEL_ID", "-1001234567890"))
+BOT_TOKEN = os.environ.get("BOT_TOKEN", ""9267498824:AAHOHWOLmf-hv3NCaDaYdqkAe144nali-ws
+ADMIN_ID = int(os.environ.get("ADMIN_ID", "8818664547"))
+VIP_CHANNEL_ID = int(os.environ.get("VIP_CHANNEL_ID", "-1006037808808"))
 
 bot = telebot.TeleBot(BOT_TOKEN)
 app = Flask(__name__)
@@ -133,4 +133,3 @@ if __name__ == "__main__":
     threading.Thread(target=run_bot).start()
     port = int(os.environ.get("PORT", 5000))
     app.run(host="0.0.0.0", port=port)
-
