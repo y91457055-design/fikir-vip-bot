@@ -4,8 +4,8 @@ from flask import Flask
 import telebot
 from telebot.types import InlineKeyboardMarkup, InlineKeyboardButton
 
-BOT_TOKEN = os.environ.get("BOT_TOKEN", "")
-ADMIN_ID = int(os.environ.get("ADMIN_ID", 9267498824:AAHOHWOLmf-hv3NCaDaYdqkAe144nali-ws8818664547"))
+BOT_TOKEN = os.environ.get("BOT_TOKEN", "YOUR_BOT_TOKEN_HERE")
+ADMIN_ID = int(os.environ.get("ADMIN_ID", "8818664547"))
 VIP_CHANNEL_ID = int(os.environ.get("VIP_CHANNEL_ID", "-1006037808808"))
 
 bot = telebot.TeleBot(BOT_TOKEN)
